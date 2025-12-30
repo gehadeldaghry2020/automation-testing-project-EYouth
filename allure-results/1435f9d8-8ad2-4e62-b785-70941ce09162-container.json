@@ -1,0 +1,1 @@
+{"uuid":"1435f9d8-8ad2-4e62-b785-70941ce09162","name":"tests.LoginInvalidTests.setUp","children":["c5f5d6fb-887a-4f1b-a392-50b75dfa9e8d"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767133291603,"stop":1767133293694}],"afters":[],"start":1767133291603,"stop":1767133293694}

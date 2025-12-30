@@ -1,0 +1,15 @@
+{
+  "emptyUsername":
+  {
+    "fullName": "Jehad Eldaghry",
+    "username": "gehad",
+    "country": "مصر",
+    "gender": "أنثى",
+    "governorate": "الغربية",
+    "email": "gehaddeldaghry@gmail.com",
+    "phone": "01012345678",
+    "password": "G2002@1234",
+    "confirmPassword": "G2002@1234",
+    "expectedError": "اسم المستخدم مطلوب"
+  }
+}

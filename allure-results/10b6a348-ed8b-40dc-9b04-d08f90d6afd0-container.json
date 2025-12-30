@@ -1,0 +1,1 @@
+{"uuid":"10b6a348-ed8b-40dc-9b04-d08f90d6afd0","name":"tests.VerifyLinkedinTests.setUp","children":["a8864ee3-4b02-46b4-992f-022898b2cf47"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767133447837,"stop":1767133452628}],"afters":[],"start":1767133447837,"stop":1767133452628}
