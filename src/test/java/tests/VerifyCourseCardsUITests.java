@@ -1,5 +1,4 @@
 package tests;
-
 import Pages.CartPage;
 import Pages.CoursesPage;
 import Pages.HomePage;
@@ -16,8 +15,8 @@ import org.testng.Assert;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.Test;
 import utils.DriverManager;
-
 import java.time.Duration;
+
 
 public class VerifyCourseCardsUITests {
 
@@ -44,7 +43,7 @@ public class VerifyCourseCardsUITests {
     @Step("Open browser and initialize pages")
     public void openBrowserAndInitPages() {
         driver = DriverManager.getDriver();
-        wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+        wait = new WebDriverWait(driver, Duration.ofSeconds(40));
         driver.get("https://eyouthlearning.com/");
 
         signInPage = new SignInPage(driver);

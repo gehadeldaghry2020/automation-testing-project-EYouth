@@ -1,1 +1,0 @@
-{"uuid":"2423f9b8-538a-41c3-bc29-8560104308de","name":"tests.SubscribeCourseTests","children":["27b34b78-771c-4ff0-950d-6e0751e0dc9b"],"befores":[],"afters":[{"name":"tearDown","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767133355906,"stop":1767133357756}],"start":1767133275853,"stop":1767133469281}

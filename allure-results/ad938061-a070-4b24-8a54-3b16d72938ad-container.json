@@ -1,1 +1,0 @@
-{"uuid":"ad938061-a070-4b24-8a54-3b16d72938ad","name":"tests.RegistrationTests.setUp","children":["1f392ea6-4a60-4bfb-ac1b-ccd1ade8534a"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767133599483,"stop":1767133601669}],"afters":[],"start":1767133599483,"stop":1767133601669}

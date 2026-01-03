@@ -1,0 +1,17 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test Case #11: Verify first course card UI contains image, title, instructor name, and subscribe button","19714","setUp","Default Suite","2026-01-03","passed","2026-01-03","tests.VerifyCourseCardsUITests","EYOUTH_Automation","tests.VerifyCourseCardsUITests","setUp"
+"Enter Empty UserName, Enter Empty Password , click on Sign in Button , Assert on the Message","2089","Test Case #6: Login with empty fields","Surefire suite","2026-01-03","passed","2026-01-03","tests.LoginWithEmptyFieldsTests","Surefire test","tests.LoginWithEmptyFieldsTests","loginWithEmptyCredentials"
+"From the Courses page, open any course and verify 'حول الدورة التدريبية' section is displayed","8899","Test Case #2: Open course details","Surefire suite","2026-01-03","passed","2026-01-03","tests.CourseDetailsTests","Surefire test","tests.CourseDetailsTests","openCourseDetailsTest"
+"Click 'انضم لنا', then select 'انضم كطالب', and verify that the page URL contains /signup","916","Test Case #3 :Verify opening registration page via Join Us -> Join as Student","Surefire suite","2026-01-03","passed","2026-01-03","tests.RegistrationTests","Surefire test","tests.RegistrationTests","openRegistrationPage"
+"Open website
+Click 'انضم لنا'
+Choose 'انضم لنا كطالب'
+Fill all fields except username
+Verify validation message is displayed
+","9330","Test Case #4 :Register with empty username field","Surefire suite","2026-01-03","passed","2026-01-03","tests.SignUpValidationTests","Surefire test","tests.SignUpValidationTests","registerWithEmptyUsername"
+"Test Case #7: Subscribe to a specific course and verify it appears in the cart","24675","setUp","Surefire suite","2026-01-03","passed","2026-01-03","tests.SubscribeCourseTests","Surefire test","tests.SubscribeCourseTests","setUp"
+"Verify that clicking the Facebook icon navigates to facebook.com","11814","verifyFacebookLink","Surefire suite","2026-01-03","passed","2026-01-03","tests.VerifyFacebookTests","Surefire test","tests.VerifyFacebookTests","verifyFacebookLink"
+"Enter Invalid UserName, Enter Invalid Password , click on Sign in Button , Assert on the Message ","2103","Test Case #5: Login with invalid credentials","Surefire suite","2026-01-03","passed","2026-01-03","tests.LoginInvalidTests","Surefire test","tests.LoginInvalidTests","loginWithInvalidCredentials"
+"Enter a valid search keyword, select suggestion, click search, and verify course title","3801","Test Case #1: Search Test Case: Verify searching with valid keyword","Surefire suite","2026-01-03","passed","2026-01-03","tests.SearchTests","Surefire test","tests.SearchTests","searchWithValidKeyword"
+"Verify that clicking the instagram icon navigates to instagram.com","14026","verifyInstagramLink","Surefire suite","2026-01-03","passed","2026-01-03","tests.VerifyInstagramTests","Surefire test","tests.VerifyInstagramTests","verifyInstagramLink"
+"Verify that clicking the Facebook icon navigates to linkedin.com","16191","verifyLinkedinLink","Surefire suite","2026-01-03","passed","2026-01-03","tests.VerifyLinkedinTests","Surefire test","tests.VerifyLinkedinTests","verifyLinkedinLink"

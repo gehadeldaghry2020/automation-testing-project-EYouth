@@ -2,11 +2,14 @@ package tests;
 
 import Pages.*;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.*;
 import utils.DriverManager;
 import io.qameta.allure.Step;
 import io.qameta.allure.Description;
+
+import java.time.Duration;
 
 public class VerifyFacebookTests {
     WebDriver driver;
@@ -22,6 +25,7 @@ public class VerifyFacebookTests {
     @Step("Open browser, go to website, initialize pages and login")
     public void setUp() {
         driver = DriverManager.getDriver();
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(40));
         driver.get("https://eyouthlearning.com/");
 
         // تهيئة الصفحات
@@ -42,6 +46,7 @@ public class VerifyFacebookTests {
      public void verifyFacebookLink() {
          // تسجيل الدخول
          login();
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(40));
 
         String facebookXPath = "//*[@id=\"root\"]/div/footer/div[1]/div[5]/div/div[1]/a";
 
@@ -62,6 +67,7 @@ public class VerifyFacebookTests {
         Assert.assertTrue(currentUrl.contains("facebook.com"), "URL does not contain facebook.com");
         driver.get("https://eyouthlearning.com/");
     }
+
 
     @AfterMethod
     @Step("Close browser")

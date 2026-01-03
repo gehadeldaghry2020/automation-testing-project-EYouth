@@ -1,1 +1,0 @@
-{"uuid":"05996e64-c570-48cc-ac94-35ff4ffe113d","name":"tests.CourseDetailsTests.setUp","children":["5ba94ece-6d98-4cb1-8410-6422e5364708"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767132376175,"stop":1767132416460}],"afters":[],"start":1767132376172,"stop":1767132416464}

@@ -117,5 +117,7 @@ public class HomePage {
         ((JavascriptExecutor) driver).executeScript("arguments[0].click();", btn);
     }
 
+    /* --------------------------------------------------------- -------------------------------------------------- */
+
 
 }
